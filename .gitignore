@@ -37,5 +37,3 @@ yarn-error.log*
 .netlify
 provided_materials/
 data/
-
-config.bat
